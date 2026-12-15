@@ -59,6 +59,7 @@ Full-stack online store where Nepali people living in Malta order groceries from
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 </p>
+🔗 **Live:** [https://hamalbazar.com]
 
 ### 🏢 [Manpower Recruitment Platform: Backend](https://github.com/biswash12-stac/Manpower-project)
 
